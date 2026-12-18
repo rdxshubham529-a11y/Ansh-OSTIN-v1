@@ -47,7 +47,7 @@ ADMIN_DB_PATH = "admin_db.json"  # User tracking database
 # ============================================================
 REQUIRED_CHANNEL = "@ANSHTOOL"  # Channel to join
 CHANNEL_LINK = "https://t.me/ANSHTOOL"  # Channel invite link
-WELCOME_IMAGE = "https://imgh.in/host/gdzq2c"  # Welcome image URL
+WELCOME_IMAGE = "https://kommodo.ai/i/0mAj3kwgAv6JTlGxIia3"  # Welcome image URL
 
 bot = telebot.TeleBot(API_TOKEN)
 
